@@ -7,14 +7,14 @@ class Microcd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/microcd-dev/homebrew-tap/releases/download/v0.46.3/microcd-darwin-aarch64.tar.gz"
-      mirror "https://packages.microcd.dev/homebrew/v0.46.3/microcd-darwin-aarch64.tar.gz"
-      sha256 "efea5b290accbc58774de0973c91a1f321a3bb74ba8e7095f14452d164f527d7"
+      url "https://github.com/microcd-dev/homebrew-tap/releases/download/v0.47.0/microcd-darwin-aarch64.tar.gz"
+      mirror "https://packages.microcd.dev/homebrew/v0.47.0/microcd-darwin-aarch64.tar.gz"
+      sha256 "63dbd4bc800f4a21b79febaa577952e75f1c182f57acd095c68f1f882e714853"
     end
     on_intel do
-      url "https://github.com/microcd-dev/homebrew-tap/releases/download/v0.46.3/microcd-darwin-x86_64.tar.gz"
-      mirror "https://packages.microcd.dev/homebrew/v0.46.3/microcd-darwin-x86_64.tar.gz"
-      sha256 "81c1e96bd15fcca1cdb311102879d93970d2485246599fb630c6480663096ed4"
+      url "https://github.com/microcd-dev/homebrew-tap/releases/download/v0.47.0/microcd-darwin-x86_64.tar.gz"
+      mirror "https://packages.microcd.dev/homebrew/v0.47.0/microcd-darwin-x86_64.tar.gz"
+      sha256 "267eb7770a9267b6c4f05dd4b25f2dc047b56d4835001ad9fcec022fbc4c14bd"
     end
   end
 
